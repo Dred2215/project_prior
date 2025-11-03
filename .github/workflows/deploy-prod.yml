@@ -1,0 +1,14 @@
+name: Deploy to Easypanel
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Trigger Easypanel Deployment
+        run: curl -X GET http://93.127.185.104:3000/api/deploy/23224c3fdde0af4429020394f73861b15deedaf3f2152300

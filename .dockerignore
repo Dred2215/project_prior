@@ -1,0 +1,9 @@
+node_modules
+dist
+backup
+prompts
+.git
+.gitignore
+.env
+.env.*
+!.env.example

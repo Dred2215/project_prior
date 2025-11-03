@@ -1,0 +1,711 @@
+<form id="fullForm" onSubmit={handleSubmit} className="space-y-6">
+
+        {/* Seção 1: Social */}
+        <div id="secaoSocial" className="space-y-4">
+          <h2 className="text-green-700 border-b border-gray-300 pb-2 text-center font-raleway text-[28px] md:text-[35px]">
+            Social and Cultural Information
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+            <div>
+              <label className="block font-semibold mb-1">Name and Last Name (Just Initials):</label>
+              <input
+                type="text"
+                name="Nome"
+                placeholder="e.g. L.M."
+                required
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Place of birth (country and city):</label>
+              <input
+                type="text"
+                name="PaisCidade"
+                placeholder="e.g. Sydney, Australia"
+                required
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Gender:</label>
+              <select
+                name="Genero"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              >
+                <option value="">Select</option>
+                <option value="Masculino">Male</option>
+                <option value="Feminino">Female</option>
+                <option value="Outro">Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Date of Birth:</label>
+              <input
+                type="date"
+                name="DatadeNascimento"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Languages spoken:</label>
+              <input
+                type="text"
+                name="IdiomasFalados"
+                placeholder="e.g. Portuguese, Spanish"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Do they have a religion or meaningful beliefs? If so, specify:</label>
+              <input
+                type="text"
+                name="Religiao"
+                placeholder="e.g. Catholic"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div className="md:col-span-2">
+              <label className="block font-semibold mb-1">Do you know if they have any special cultural tradition? If so, specify:</label>
+              <textarea
+                name="CulturaTradicional"
+                placeholder="e.g. Celebrates Lunar New Year, eats specific dishes on holidays..."
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              ></textarea>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Marital Status:</label>
+              <input
+                type="text"
+                name="EstadoCivil"
+                placeholder="e.g. Married, Widowed"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Have they immigrated? If yes, when and where to?</label>
+              <textarea
+                name="Imigracao"
+                placeholder="e.g. Moved to Portugal in 1990 for work"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              ></textarea>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Do they have children? Mention quantity and grandchildren if applicable:</label>
+              <input
+                type="text"
+                name="FilhosQntd"
+                placeholder="e.g. 2 children, 3 grandchildren"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Are family members present in their daily life?</label>
+              <select
+                name="FamiliaMembros"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              >
+                <option value="">Select</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+                <option value="Occasionally">Occasionally</option>
+                <option value="They live far away but call frequently">They live far away but call frequently</option>
+              </select>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Food Preferences (favourites and dislikes):</label>
+              <input
+                type="text"
+                name="PreferenciaComida"
+                placeholder="e.g. Loves chocolate, dislikes spicy food"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Current Residential style:</label>
+              <select
+                name="OndeVivem"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 text-black focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              >
+                <option value="">Select</option>
+                <option value="Sozinho">Alone</option>
+                <option value="Com a família">With family</option>
+                <option value="Casa de repouso">Nursing home</option>
+                <option value="Outro">Other</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+          {/* Checkboxes: Available Resources */}
+          <div>
+            <label className="block font-semibold mb-1">
+              Which of the following resources are available for the individual's daily activities?
+            </label>
+            <div className="grid grid-cols-2 gap-x-6 gap-y-2 text-black">
+              <label className="inline-flex items-center gap-2">
+                <input type="checkbox" name="Outro" value="Music room" /> Music room
+              </label>
+              <label className="inline-flex items-center gap-2">
+                <input type="checkbox" name="Outro" value="Art/Craft room" /> Art/Craft room
+              </label>
+              <label className="inline-flex items-center gap-2">
+                <input type="checkbox" name="Outro" value="Adapted kitchen" /> Adapted kitchen
+              </label>
+              <label className="inline-flex items-center gap-2">
+                <input type="checkbox" name="Outro" value="Meditation/Prayer room" /> Meditation/Prayer room
+              </label>
+            </div>
+          </div>
+
+          {/* Textarea: If Other, Please Specify */}
+          <div>
+            <label className="block font-semibold mb-1">If you tick other, please specify</label>
+            <textarea
+              name="PreferenciaRelatorio"
+              placeholder="Type..."
+              className="w-full h-24 bg-white border border-black rounded-lg py-3 px-4 text-black placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent h-full"
+            ></textarea>
+          </div>
+
+        </div>
+
+
+        {/* Seção 2: Ocupação */}
+        <div id="secaoOcupacao" className="space-y-4">
+          <h2 className="text-green-700 border-b border-gray-300 pb-2 text-center font-raleway text-[28px] md:text-[35px]">
+            Occupation and Interests
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-black">
+            <div>
+              <label className="block font-semibold mb-1">
+                What is their level of education (How many years of study and their certificates):
+              </label>
+              <input
+                type="text"
+                name="Educacao"
+                placeholder="e.g. Graduated in Engineering in their country"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1 pt-6">
+                Are they able to read or write in any language?
+              </label>
+              <input
+                type="text"
+                name="HabilidadesLeituraEscrita"
+                placeholder="e.g. Able to read and write in French"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">
+                Occupations throughout their life:
+              </label>
+              <textarea
+                name="OcupacoesVida"
+                placeholder="e.g. Worked as Mechanic in their country for 13 years and opened a shop when immigrated"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              ></textarea>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">
+                Do they have HOBBIES (indicate if it is past or currently):
+              </label>
+              <input
+                type="text"
+                name="PassaTempo"
+                placeholder="e.g. Gardening, Reading Newspaper"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">
+                What they like to watch on TV and listen to on radio?
+              </label>
+              <input
+                type="text"
+                name="Entretenimento"
+                placeholder="e.g. Watch MR. Bean on Youtube"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">
+                What they like to do during free time (past and current interest):
+              </label>
+              <input
+                type="text"
+                name="TempoLivre"
+                placeholder="e.g. Used to like playing soccer with grandkids"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Seção 4: Medical History */}
+        <div id="secaoMedico" className="space-y-4">
+          <h2 className="text-green-700 border-b border-gray-300 pb-2 text-center font-raleway text-[28px] md:text-[35px]">
+            Medical History
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-black">
+            <div>
+              <label className="block font-semibold mb-1">
+                Please provide summary of their medical history, including diagnosis:
+              </label>
+              <textarea
+                name="HistoricoMedico"
+                rows={3}
+                placeholder="Type..."
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              ></textarea>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1 pt-6">Medications:</label>
+              <textarea
+                name="Medicacoes"
+                rows={3}
+                placeholder="Type..."
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              ></textarea>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">
+                Cognition and Behavior (Any Physical or Cognitive Decline):
+              </label>
+              <textarea
+                name="CognicaoComportamento"
+                rows={3}
+                placeholder="e.g. Alzheimer, Vascular Dementia, Parkinsons..."
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              ></textarea>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Mobility:</label>
+              <input
+                type="text"
+                name="Mobilidade"
+                placeholder="e.g. Walks freely, needs aids, wheelchair..."
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Sensory:</label>
+              <input
+                type="text"
+                name="Sensorial"
+                placeholder="e.g. wears dentures, glasses, hearing aids"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Nutrition and Hydration:</label>
+              <input
+                type="text"
+                name="NutricaoHidratacao"
+                placeholder="e.g. eats normal diet, thin fluids, diabetic..."
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Personal Care:</label>
+              <input
+                type="text"
+                name="CuidadosPessoais"
+                placeholder="e.g. Requires assistance to get dressed"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Toileting and Continence:</label>
+              <input
+                type="text"
+                name="Continencia"
+                placeholder="e.g. Requires assistance with positioning in toilet"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+              />
+            </div>
+          </div>
+
+          <div className="pt-2 text-sm text-gray-600 italic">
+            If you are unsure of your answers, you may select from the options below instead of typing. Otherwise just skip to the "Carer Details" section.
+          </div>
+        </div>
+
+
+
+        {/* Seção 5: Sensory Background */}
+        <div id="secaoSensorial" className="space-y-6 text-black">
+          <h2 className="text-green-700 border-b border-gray-300 pb-2 text-center font-raleway text-[28px] md:text-[35px]">
+            Sensory Background
+          </h2>
+
+          <p className="text-center text-gray-700">
+            Tick the item(s) below that best represent the person you are seeking guidance for.
+          </p>
+
+          {/* Audição, Visão, Paladar */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div>
+              <h4 className="font-semibold mb-2">Hearing</h4>
+              <div className="flex flex-col gap-2">
+                <label><input type="checkbox" name="Audicao" value="Normal" /> Normal</label>
+                <label><input type="checkbox" name="Audicao" value="Use hearing aids" /> Use hearing aids</label>
+                <label><input type="checkbox" name="Audicao" value="Requires aids but doesn't use" /> Requires aids but doesn’t use it</label>
+                <label><input type="checkbox" name="Audicao" value="Impaired" /> Impaired</label>
+                <label><input type="checkbox" name="Audicao" value="Complete Deaf" /> Complete Deaf</label>
+              </div>
+            </div>
+
+            <div>
+              <h4 className="font-semibold mb-2">Visual</h4>
+              <div className="flex flex-col gap-2">
+                <label><input type="checkbox" name="Visao" value="Normal" /> Normal</label>
+                <label><input type="checkbox" name="Visao" value="Glasses" /> Glasses</label>
+                <label><input type="checkbox" name="Visao" value="Requires glasses but doesn't use" /> Requires glasses but doesn’t use it</label>
+                <label><input type="checkbox" name="Visao" value="Impaired" /> Impaired</label>
+                <label><input type="checkbox" name="Visao" value="Complete Death" /> Complete Death</label>
+              </div>
+            </div>
+
+            <div>
+              <h4 className="font-semibold mb-2">Taste</h4>
+              <div className="flex flex-col gap-2">
+                <label><input type="checkbox" name="Paladar" value="Normal" /> Normal</label>
+                <label><input type="checkbox" name="Paladar" value="Preferences to taste" /> Preferences to particular tastes</label>
+                <label><input type="checkbox" name="Paladar" value="Sensible to taste" /> Sensitive to some tastes</label>
+                <label><input type="checkbox" name="Paladar" value="Don't like eating" /> Doesn’t like eating</label>
+                <label><input type="checkbox" name="Paladar" value="Put everything in mouth" /> Puts everything in mouth</label>
+                <label><input type="checkbox" name="Paladar" value="Unable to eat" /> Unable to eat (peg feed)</label>
+              </div>
+            </div>
+          </div>
+
+          {/* Expressão e Nutrição */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+            <div>
+              <h4 className="font-semibold mb-2">Expression language</h4>
+              <div className="flex flex-col gap-2">
+                <label><input type="checkbox" name="LinguagemExpressao" value="Able to express" /> Able to express freely</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Use descriptions" /> Forgets names, uses descriptions</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Name but can't describe" /> Can name, not describe</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Unreasonable speech" /> Unreasonable speech</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Only sounds" /> Only sounds</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Language barrier" /> Language barrier</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Only gestures" /> Only gestures</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Body language" /> Body language</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Non verbal" /> Non verbal</label>
+                <label><input type="checkbox" name="LinguagemExpressao" value="Write" /> Writes</label>
+              </div>
+            </div>
+
+            <div>
+              <h4 className="font-semibold mb-2">Nutritional Data</h4>
+              <div className="grid grid-cols-1 md:grid-cols-1 gap-4">
+                <div>
+                  <h5 className="font-medium mb-1">Level of Food</h5>
+                  <div className="flex flex-col gap-2">
+                    <label><input type="checkbox" name="Nutricao_comida" value="Regular" /> Regular</label>
+                    <label><input type="checkbox" name="Nutricao_comida" value="Easy to chew" /> Easy to chew</label>
+                    <label><input type="checkbox" name="Nutricao_comida" value="Soft bite" /> Soft bite size</label>
+                    <label><input type="checkbox" name="Nutricao_comida" value="Mice and moist" /> Moist and minced</label>
+                    <label><input type="checkbox" name="Nutricao_comida" value="Puree" /> Puree</label>
+                  </div>
+                </div>
+
+                <div>
+                  <h5 className="font-medium mb-1">Level of Drink</h5>
+                  <div className="flex flex-col gap-2">
+                    <label><input type="checkbox" name="Nutricao_liquida" value="Thin fluids" /> Thin fluids</label>
+                    <label><input type="checkbox" name="Nutricao_liquida" value="Thick" /> Thick</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Seção 6: Mobilidade */}
+        <div id="secaoMobilidade" className="space-y-6 text-black">
+          <h2 className="text-green-700 border-b border-gray-300 pb-2 text-center font-raleway text-[28px] md:text-[35px]">
+            Mobility Data
+          </h2>
+
+          <p className="text-center text-gray-700">
+            Tick the item(s) below that best represent the person you are seeking guidance for.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+            {/* Coluna: Pernas */}
+            <div>
+              <p className="font-semibold mb-2">Physical Ability - Legs</p>
+              <div className="flex flex-col gap-2">
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="Normal walking" /> Normal walking
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="Walking with difficulty" /> Walking with difficulty
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="1 person assist" /> 1 person assist
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="2 person assist" /> 2 person assist
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="Assisted walking with 4ww/frame/stick" /> Assisted walking with 4ww/frame/stick
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="Wheelchair (self wheeled)" /> Wheelchair (self wheeled)
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="Wheelchair (need to be pushed)" /> Wheelchair (need to be pushed)
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="Tub Chair" /> Tub Chair
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityLegs" value="Bed Bound" /> Bed Bound
+                </label>
+              </div>
+            </div>
+
+            {/* Coluna: Mãos */}
+            <div>
+              <p className="font-semibold mb-2">Physical Ability - Hands</p>
+              <div className="flex flex-col gap-2">
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityHands" value="Free movement of hands" /> Free movement of hands (precise - able to hold cutlery/pencils)
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityHands" value="Raw Movements" /> Raw Movements (slow/shaking or with difficulty)
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityHands" value="Simple movements" /> Simple movements (open and close)
+                </label>
+                <label className="inline-flex items-center gap-2">
+                  <input type="checkbox" name="AbilityHands" value="Rigid hands" /> Rigid hands
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        {/* Seção 7: Cognitive Abilities and Behaviors */}
+        <div id="secaoCognitivo" className="space-y-6 text-black">
+          <h2 className="text-green-700 border-b border-gray-300 pb-2 text-center font-raleway text-[28px] md:text-[35px]">
+            Cognitive Abilities and Behaviors
+          </h2>
+          <p className="text-center text-gray-700">
+            Tick the item(s) below that best represent the person you are seeking guidance for.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Agitation */}
+            <div>
+              <p className="font-semibold mb-2">Agitation</p>
+              <div className="flex flex-col gap-2">
+                {["Able to self initiate tasks", "Resealable patience level", "Impulsive", "Knows limits", "Wandering"].map((item) => (
+                  <label key={item}>
+                    <input type="checkbox" name="Agitation" value={item} /> {item}
+                  </label>
+                ))}
+              </div>
+            </div>
+
+            {/* Attention */}
+            <div>
+              <p className="font-semibold mb-2">Attention</p>
+              <div className="flex flex-col gap-2">
+                {["Holds attention for long periods", "Short periods", "Only with engagement", "Unable to pay attention"].map((item) => (
+                  <label key={item}>
+                    <input type="checkbox" name="Attention" value={item} /> {item}
+                  </label>
+                ))}
+              </div>
+            </div>
+
+            {/* Understanding */}
+            <div>
+              <p className="font-semibold mb-2">Understanding / Follow Instructions</p>
+              <div className="flex flex-col gap-2">
+                {["Associate", "Need clues", "No understanding"].map((item) => (
+                  <label key={item}>
+                    <input type="checkbox" name="Understanding" value={item} /> {item}
+                  </label>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* Long Term Memory / Perception */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <p className="font-semibold mb-2">Long term Memory</p>
+              <div className="flex flex-col gap-2">
+                {[
+                  "All details", "Some details", "Needs clues", "Cultural knowledge", "Lives in the past",
+                  "ADL habits", "No memory", "Looped speech"
+                ].map((item) => (
+                  <label key={item}>
+                    <input type="checkbox" name="LongTermMemory" value={item} /> {item}
+                  </label>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <p className="font-semibold mb-2">Perception</p>
+              <div className="flex flex-col gap-2">
+                {[
+                  "Correct use of objects", "Difficulty with colours", "Sensibility to lights",
+                  "Need environment", "Can't see", "Difficulty with small objects"
+                ].map((item) => (
+                  <label key={item}>
+                    <input type="checkbox" name="Perception" value={item} /> {item}
+                  </label>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* Challenging Behaviors */}
+          <div>
+            <p className="font-semibold mb-2">Challenging Behaviors</p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {[
+                "Wandering aimlessly", "Wants to go back home", "Verbal aggression", "Physical aggression",
+                "Looks for way out", "Isolation", "Hallucinations", "Refusal of care"
+              ].map((item) => (
+                <label key={item}>
+                  <input type="checkbox" name="ChallengingBehaviors" value={item} /> {item}
+                </label>
+              ))}
+            </div>
+          </div>
+
+          {/* Triggers */}
+          <div>
+            <p className="font-semibold mb-2">Triggers</p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {["Loud noises", "Being alone", "Interaction with unfamiliar people", "Change in routine", "Other"].map((item) => (
+                <label key={item}>
+                  <input type="checkbox" name="BehaviorTriggers" value={item} /> {item}
+                </label>
+              ))}
+            </div>
+          </div>
+
+          {/* Redução de Comportamentos + Info adicional */}
+          <div className="space-y-4">
+            <div>
+              <label className="block font-semibold mb-1">Measures already attempted to reduce these behaviors:</label>
+              <textarea name="BehaviorReductionMeasures" placeholder="e.g. Not effective because I don’t understand..." rows={3}
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+            </div>
+            <div>
+              <label className="block font-semibold mb-1">OPTIONAL: Additional Information</label>
+              <textarea name="addInfo" placeholder="Type here..." rows={3}
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+            </div>
+          </div>
+        </div>
+        
+
+        {/* Seção 8: Carer Details */}
+        <div id="secaoCuidador" className="space-y-6 text-black">
+          <h2 className="text-green-700 border-b border-gray-300 pb-2 text-center font-raleway text-[28px] md:text-[35px]">
+            Carer Details
+          </h2>
+          <p className="text-center text-gray-700">
+            This section is about the person filling this form. We need to know your relationship with the older adult, your country of residence, and the language you speak to better assist you.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div>
+              <label className="block font-semibold mb-1">Relationship with the person</label>
+              <select name="NivelRelacionamento" className="w-full bg-white border border-black rounded-lg py-3 px-4 focus:outline-none focus:ring-2 focus:ring-purple-500">
+                <option value="">Select</option>
+                <option value="Spouse">Spouse</option>
+                <option value="Child">Child</option>
+                <option value="Grandchild">Grandchild</option>
+                <option value="Friend">Friend</option>
+                <option value="Professional Caregiver">Professional Caregiver</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Your Place of Birth</label>
+              <input type="text" name="LocalNascimento" placeholder="e.g. Sydney, Australia"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Your Place of Residence</label>
+              <input type="text" name="Residencia" placeholder="e.g. Sydney, Australia"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Same cultural background?</label>
+              <select name="MesmaCultura" className="w-full bg-white border border-black rounded-lg py-3 px-4 focus:outline-none focus:ring-2 focus:ring-purple-500">
+                <option value="">Select...</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+              </select>
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Preferred Report Language</label>
+              <input type="text" name="IdiomaRelatorio" placeholder="e.g. Portuguese"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+            </div>
+
+            <div>
+              <label className="block font-semibold mb-1">Your Expectations</label>
+              <input type="text" name="ExpectativaRelatorio" placeholder="Type what you hope to see/learn"
+                className="w-full bg-white border border-black rounded-lg py-3 px-4 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+            </div>
+          </div>
+        </div>
+
+
+        <button
+          type="submit"
+          className="w-full bg-purple-700 hover:bg-purple-800 text-white font-bold py-3 px-6 rounded-lg flex items-center justify-center"
+        >Submit</button>
+
+      </form>

@@ -1,0 +1,81 @@
+/* Exemplo: src/styles/markdown.css */
+
+.markdown h1, .markdown h2, .markdown h3, .markdown h4 {
+  color: #5b21b6; /* Roxo escuro */
+  font-weight: bold;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.markdown h1 {
+  font-size: 2rem;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.5rem;
+}
+
+.markdown h2 {
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.markdown h3 {
+  font-size: 1.2rem;
+  margin-top: 1.2rem;
+}
+
+.markdown ul, .markdown ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.markdown li {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background: #fff;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(91,33,182,0.05);
+}
+
+.markdown th, .markdown td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.markdown th {
+  background: #ede9fe;
+  color: #5b21b6;
+  font-weight: bold;
+}
+
+.markdown tr:nth-child(even) {
+  background: #f3f4f6;
+}
+
+.markdown strong {
+  color: #5b21b6;
+}
+
+.markdown p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.markdown {
+  font-family: 'Inter', Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.markdown .section {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+

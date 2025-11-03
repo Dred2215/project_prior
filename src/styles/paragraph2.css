@@ -1,0 +1,164 @@
+/* Relatorio.css (CORRIGIDO) */
+
+body,
+#conteudoRelatorio {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 20px;
+  color: #111827;
+}
+
+/* ─────────── GERAL / PARÁGRAFO 1 ─────────── */
+
+/* Tabela (funciona para o Parágrafo 1) */
+#conteudoRelatorio table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+#conteudoRelatorio th,
+#conteudoRelatorio td {
+  padding: 12px 15px;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+  font-size: 15px;
+}
+#conteudoRelatorio th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  font-size: 16px;
+}
+#conteudoRelatorio tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+#conteudoRelatorio tbody tr:hover {
+  background-color: #e5e7eb;
+}
+
+/* Resumo Histórico (Parágrafo 1) */
+#conteudoRelatorio .paragraph1-summary-label {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+#conteudoRelatorio .paragraph1-summary {
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+/* ─────────── PARÁGRAFO 2 ─────────── */
+
+/* Título principal do parágrafo 2 */
+#conteudoRelatorio .paragraph2-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+/* Bloco de cada tema */
+#conteudoRelatorio .paragraph2-tema {
+  margin-bottom: 24px;
+}
+
+/* Título de cada tema dentro do parágrafo */
+#conteudoRelatorio .paragraph2-tema .tema-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+/* Parágrafo explicativo (corrigido de .tema-content para .tema-conteudo) */
+#conteudoRelatorio .paragraph2-tema .tema-conteudo {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+/* Títulos das sub-listas (ex: "Implication", "Care Approach") */
+#conteudoRelatorio .paragraph2-tema .tema-sub-item strong {
+  font-weight: bold;
+  font-size: 15px;
+  display: block;
+  margin-top: 12px;
+}
+
+/* Itens das sub-listas (bullets) */
+#conteudoRelatorio .paragraph2-tema .tema-sub-bullet {
+  font-size: 14px;
+  margin-left: 20px;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+
+/* ─────────── PARÁGRAFO 3 ─────────── */
+
+/* Bloco geral de uma seção do parágrafo 3 */
+#conteudoRelatorio .paragraph3 {
+  margin-top: 24px;
+}
+
+/* Título principal do parágrafo 3 */
+#conteudoRelatorio .paragraph3-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+/* Título de cada seção (ex: "Diagnósticos") */
+#conteudoRelatorio .paragraph3 .tema-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+/* Descrição da seção */
+#conteudoRelatorio .paragraph3 .tema-desc {
+  font-size: 15px;
+  margin-bottom: 8px;
+  font-style: italic;
+  color: #4b5563;
+}
+
+/* Itens da lista do parágrafo 3 */
+#conteudoRelatorio .paragraph3 .tema-sub {
+  font-size: 14px;
+  margin-left: 20px;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+/* ─────────── PARÁGRAFO 4 ─────────── */
+/* CORREÇÃO: Removidos os seletores por ID e substituídos por classes */
+
+/* Título principal do parágrafo 4 */
+#conteudoRelatorio .paragraph4-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+/* Bloco geral de uma seção do parágrafo 4 */
+#conteudoRelatorio .paragraph4 {
+  margin-top: 24px;
+}
+
+/* Título de cada seção (ex: "Comportamentos Desafiadores") */
+#conteudoRelatorio .paragraph4 .tema-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+/* Itens da lista do parágrafo 4 */
+#conteudoRelatorio .paragraph4 .tema-sub {
+  font-size: 14px;
+  margin-left: 20px;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
